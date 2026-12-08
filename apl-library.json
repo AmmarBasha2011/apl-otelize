@@ -1,0 +1,20 @@
+{
+  "name": "otelize",
+  "package": "otelize",
+  "version": "1.0.0",
+  "title": "مكتبة otelize للغة APL",
+  "description": "مكتبة otelize للغة APL. كلمات عربية للغة APL تلف حزمة otelize.",
+  "entry": "otelize_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "otelize"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "otelize"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-otelize"
+}
